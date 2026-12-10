@@ -2,6 +2,16 @@
 const SPACE_WEATHER_EVENTS = [
   {
     "type": "RBE",
+    "issued": "2026-12-09T21:02Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49965/1"
+  },
+  {
+    "type": "Report",
+    "issued": "2026-12-09T20:55Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49964/1"
+  },
+  {
+    "type": "RBE",
     "issued": "2026-12-07T21:02Z",
     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49956/1"
   },
@@ -24,15 +34,5 @@ const SPACE_WEATHER_EVENTS = [
     "type": "CME",
     "issued": "2026-12-05T18:50Z",
     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49922/1"
-  },
-  {
-    "type": "RBE",
-    "issued": "2026-12-03T13:39Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49902/1"
-  },
-  {
-    "type": "Report",
-    "issued": "2026-12-02T21:11Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49900/1"
   }
 ];
