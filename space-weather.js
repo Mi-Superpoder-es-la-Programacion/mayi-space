@@ -1,6 +1,16 @@
 // Hasta siete boletines públicos guardados de NASA DONKI. Actualizar con: python3 scripts/update_donki.py
 const SPACE_WEATHER_EVENTS = [
   {
+    "type": "CME",
+    "issued": "2026-12-12T03:54Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49989/1"
+  },
+  {
+    "type": "CME",
+    "issued": "2026-12-11T21:02Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49981/1"
+  },
+  {
     "type": "RBE",
     "issued": "2026-12-09T21:02Z",
     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49965/1"
@@ -24,15 +34,5 @@ const SPACE_WEATHER_EVENTS = [
     "type": "RBE",
     "issued": "2026-12-05T20:56Z",
     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49930/1"
-  },
-  {
-    "type": "CME",
-    "issued": "2026-12-05T19:54Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49927/1"
-  },
-  {
-    "type": "CME",
-    "issued": "2026-12-05T18:50Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49922/1"
   }
 ];
