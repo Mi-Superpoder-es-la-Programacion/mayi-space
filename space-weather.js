@@ -1,6 +1,26 @@
 // Hasta siete boletines públicos guardados de NASA DONKI. Actualizar con: python3 scripts/update_donki.py
 const SPACE_WEATHER_EVENTS = [
   {
+    "type": "Report",
+    "issued": "2026-12-30T21:10Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50281/1"
+  },
+  {
+    "type": "CME",
+    "issued": "2026-12-30T17:16Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50271/1"
+  },
+  {
+    "type": "RBE",
+    "issued": "2026-12-30T14:24Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50264/1"
+  },
+  {
+    "type": "CME",
+    "issued": "2026-12-29T21:50Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50258/1"
+  },
+  {
     "type": "RBE",
     "issued": "2026-12-28T18:41Z",
     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50241/1"
@@ -14,25 +34,5 @@ const SPACE_WEATHER_EVENTS = [
     "type": "GST",
     "issued": "2026-12-24T21:24Z",
     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50180/1"
-  },
-  {
-    "type": "RBE",
-    "issued": "2026-12-24T18:37Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50175/1"
-  },
-  {
-    "type": "RBE",
-    "issued": "2026-12-24T18:27Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50174/1"
-  },
-  {
-    "type": "CME",
-    "issued": "2026-12-24T15:01Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50162/1"
-  },
-  {
-    "type": "CME",
-    "issued": "2026-12-24T14:32Z",
-    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50158/1"
   }
 ];
